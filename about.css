@@ -1,0 +1,96 @@
+.offer-bar
+{
+    background-color: orangered;
+    font-size: 12px;
+}
+
+
+#navbarSupportedContent a{
+    color: orangered;
+    justify-content: center;
+    overflow: hidden;
+    align-items: center;
+    margin-right: 30px;
+}
+
+.container-fluid h1{
+    color: orangered;
+    font-size: 35px;
+}
+.container-fluid p
+{
+    color: orangered;
+}
+
+.container-fluid h2{
+    color: orangered;
+    font-size: 25px;
+}
+
+
+.breadcrumb-item
+{
+    color:orangered !important;
+}
+.breadcrumb-item a
+{
+    color: orangered;
+    text-decoration: none;
+}
+
+
+.breadcrumb-item a:hover
+{
+    color: brown;
+}
+.mb-3 p
+{
+    color: orangered;
+    font-size: 13px !important;
+}
+.form-control
+{
+    border: 2px solid  #ff6a4d;
+}
+.form-control::placeholder
+{
+   
+    color: orangered;
+    font-size: 13px !important;
+}
+.form-label
+{
+    color: orangered;
+    font-size: 13px !important;
+}
+.form-check-label
+{
+    color: orangered;
+    font-size: 13px !important;
+}
+
+
+.footer-end p {
+  color: #ff6a4d;
+  font-size: 14px !important;
+}
+
+
+ .form-select {
+  border: 1px solid #ff6a4d;
+  color: #ff6a4d;
+  font-size: 13px;
+  padding: 5px 10px;
+  border-radius: 4px;
+ 
+}
+
+
+/* focus time border blue varaama irukka */
+.footer-end .form-select:focus {
+  border-color: #ff6a4d;
+  box-shadow: none;
+}
+
+
+
